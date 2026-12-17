@@ -9,3 +9,13 @@ List of IC used on the board:
 - CP2102N (USB-to-UART)
 - SK6812 (RGBW led)
 - LIS2DW12 (3-axis accelerometer)
+
+## Top preview
+
+![Board top preview](docs/preview_top.png)
+
+## Preview 3d render
+
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
